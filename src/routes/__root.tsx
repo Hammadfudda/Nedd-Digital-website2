@@ -121,6 +121,26 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: INTRO_BOOT_SCRIPT }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "Nedd Digital",
+              url: "https://www.nedddigital.com",
+              telephone: "+1 (551) 866-5210",
+              email: "info@nedddigital.com",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "111 Town Square Place",
+                addressLocality: "Jersey City",
+                addressRegion: "NJ",
+                addressCountry: "US",
+              },
+            }),
+          }}
+        />
         <HeadContent />
       </head>
       <body>
