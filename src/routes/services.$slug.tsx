@@ -49,6 +49,49 @@ function ServicePage() {
           ))}
         </div>
       </section>
+      {s.faqs && s.faqs.length > 0 && (
+        <>
+          <section
+            className="mx-auto max-w-7xl px-5 pb-20 lg:px-8"
+            aria-labelledby="service-faq-heading"
+          >
+            <div className="max-w-3xl">
+              <h2 id="service-faq-heading" className="text-3xl font-semibold text-navy">
+                Frequently asked questions
+              </h2>
+              <div className="mt-8 divide-y rounded-2xl border bg-card px-6">
+                {s.faqs.map((faq) => (
+                  <details key={faq.q} className="group py-5">
+                    <summary className="cursor-pointer list-none pr-8 text-base font-semibold text-navy focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-navy">
+                      {faq.q}
+                    </summary>
+                    <p className="mt-3 max-w-3xl text-sm leading-7 text-muted-foreground">
+                      {faq.a}
+                    </p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: s.faqs.map((faq) => ({
+                  "@type": "Question",
+                  name: faq.q,
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: faq.a,
+                  },
+                })),
+              }).replace(/</g, "\\u003c"),
+            }}
+          />
+        </>
+      )}
       <ProcessSteps steps={s.process} />
       {s.related.slug === "leave-management" ? <CtaBand title="Leave Management Software" body="Manage leave requests, approvals and balances in one place." cta="Explore the product" to="/products/leave-management" /> : <CtaBand title={s.related.prompt} body="Explore a related Nedd Digital solution." cta="Talk to us" />}
     </>
