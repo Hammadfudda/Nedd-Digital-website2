@@ -39,9 +39,9 @@ export const SERVICES: Service[] = [
     slug: "bookkeeping-quickbooks",
     name: "Bookkeeping & QuickBooks",
     short: "Accurate, reconciled books in QuickBooks, closed every month and ready for your CPA.",
-    metaTitle: "Bookkeeping & QuickBooks Services | Nedd Digital",
+    metaTitle: "QuickBooks Bookkeeping & Cleanup | Nedd Digital",
     metaDescription:
-      "Monthly QuickBooks bookkeeping, reconciliation, AR/AP, job costing, cleanup and migration for small and growing businesses.",
+      "Monthly bookkeeping for small businesses, including QuickBooks setup, cleanup, bank reconciliation, AR/AP and month-end financial reports.",
     heroTitle: "Books you can actually trust, every single month.",
     heroLead: "We handle the day to day QuickBooks work so your numbers stay accurate, your accounts stay reconciled, and you're never the one scrambling to explain a gap at tax time.",
     problemTitle: "What usually goes wrong before we start",
@@ -107,9 +107,9 @@ export const SERVICES: Service[] = [
     slug: "power-bi-data-analytics",
     name: "Power BI & Data Analytics",
     short: "Power BI and Tableau dashboards built on your QuickBooks, Excel and SQL data.",
-    metaTitle: "Power BI & Tableau Dashboards, Data Analytics | Nedd Digital",
+    metaTitle: "Power BI Dashboard Development | Nedd Digital",
     metaDescription:
-      "Power BI and Tableau dashboards for cash flow, P&L, AR aging and KPIs, built from QuickBooks, Excel and SQL data.",
+      "Custom Power BI dashboards for cash flow, profit and loss, AR aging and KPIs. Connect QuickBooks, Excel and SQL data for clearer decisions.",
     heroTitle: "Turn the data you already have into answers, not more spreadsheets.",
     heroLead: "Whether your numbers live in QuickBooks, Excel, SQL or somewhere else entirely, we build Power BI or Tableau dashboards around the actual decisions you need to make, not a generic template full of charts nobody asked for.",
     problemTitle: "The problem isn't a lack of reports",
@@ -154,7 +154,7 @@ export const SERVICES: Service[] = [
     short: "Fast, responsive business websites and landing pages that explain what you do clearly.",
     metaTitle: "Website Design & Development | Nedd Digital",
     metaDescription:
-      "Business websites and landing pages: modern design, responsive development, working forms and deployment support.",
+      "Business website design and development, responsive landing pages, contact forms, SEO foundations and deployment support for growing businesses.",
     heroTitle: "A website that tells people what you do before they have to ask.",
     heroLead: "We design and build business websites and landing pages that load fast, work properly on a phone, and make it obvious how to get in touch, because that's usually the entire job a website needs to do.",
     problemTitle: "Why the current site isn't pulling its weight",
@@ -186,9 +186,9 @@ export const SERVICES: Service[] = [
     slug: "custom-software-development",
     name: "Custom Software Development",
     short: "Internal systems, workflow tools and web applications built around how you work.",
-    metaTitle: "Custom Software Development | Nedd Digital",
+    metaTitle: "Custom Business Software Development | Nedd Digital",
     metaDescription:
-      "Custom business software: internal systems, workflow tools, dashboards and web applications designed around your processes.",
+      "Custom business software, internal systems and workflow applications with user roles, dashboards, integrations, testing and deployment support.",
     heroTitle: "Software shaped around your process, not the other way round.",
     heroLead:
       "When spreadsheets and standard tools stop fitting, we build internal systems and web applications around how your business actually runs, not how a generic tool assumes every business runs.",
@@ -226,9 +226,9 @@ export const SERVICES: Service[] = [
     slug: "mobile-app-development",
     name: "Mobile App Development",
     short: "Mobile applications built from your business requirements, from design to deployment.",
-    metaTitle: "Mobile App Development | Nedd Digital",
+    metaTitle: "Mobile App Development Services | Nedd Digital",
     metaDescription:
-      "Mobile app development based on your business requirements: UI/UX design, app development, backend integration, testing and deployment.",
+      "Mobile app design and development for business needs, including UI/UX, backend and API integration, testing and app release support.",
     heroTitle: "Put your service in your customers' pocket, built around a plan that actually holds up.",
     heroLead: "We build mobile applications from clear requirements, covering design, development, integration with your existing systems, testing and release, so the app does what it's supposed to from day one.",
     problemTitle: "What usually stalls a mobile app before it starts",
@@ -254,9 +254,9 @@ export const SERVICES: Service[] = [
     slug: "logo-brand-design",
     name: "Logo & Brand Design",
     short: "Logos, visual identity and brand assets that make your business recognizable.",
-    metaTitle: "Logo & Brand Design | Nedd Digital",
+    metaTitle: "Logo & Brand Identity Design | Nedd Digital",
     metaDescription:
-      "Logo design, brand identity, visual direction and business branding assets for small and growing businesses.",
+      "Logo design and brand identity for businesses, including visual direction, color palettes, typography and ready-to-use brand assets.",
     heroTitle: "Look as professional as the work you're actually doing.",
     heroLead: "We design logos and simple, consistent brand identities so your business looks like the same business everywhere it shows up: your website, your documents, social media and signage.",
     problemTitle: "What inconsistent branding actually costs you",
