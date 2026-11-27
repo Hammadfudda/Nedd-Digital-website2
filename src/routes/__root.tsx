@@ -76,29 +76,40 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Nedd Digital | Bookkeeping, Data & Technology" },
-      { name: "description", content: "QuickBooks bookkeeping, Power BI dashboards, websites, software and branding for growing businesses." },
-      { name: "author", content: "Nedd Digital" },
-      { property: "og:title", content: "Nedd Digital | Bookkeeping, Data & Technology" },
-      { property: "og:description", content: "QuickBooks bookkeeping, Power BI dashboards, websites, software and branding for growing businesses." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
-      { rel: "icon", href: "/images/favicon.png", type: "image/png" },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" },
-    ],
-  }),
+  head: ({ matches }) => {
+    const pathname = matches[matches.length - 1]?.pathname ?? "/";
+    const canonicalPath = pathname === "/" ? "/" : pathname.replace(/\/+$/, "");
+    const canonicalUrl = `https://www.nedddigital.com${canonicalPath}`;
+
+    return {
+      meta: [
+        { charSet: "utf-8" },
+        { name: "viewport", content: "width=device-width, initial-scale=1" },
+        { title: "Nedd Digital | Bookkeeping, Data & Technology" },
+        { name: "description", content: "QuickBooks bookkeeping, Power BI dashboards, websites, software and branding for growing businesses." },
+        { name: "author", content: "Nedd Digital" },
+        { property: "og:title", content: "Nedd Digital | Bookkeeping, Data & Technology" },
+        { property: "og:description", content: "QuickBooks bookkeeping, Power BI dashboards, websites, software and branding for growing businesses." },
+        { property: "og:type", content: "website" },
+        { property: "og:url", content: canonicalUrl },
+        { property: "og:site_name", content: "Nedd Digital" },
+        { property: "og:image", content: "https://www.nedddigital.com/images/nedddigital-website.jpg" },
+        { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:image", content: "https://www.nedddigital.com/images/nedddigital-website.jpg" },
+      ],
+      links: [
+        ...(canonicalPath === "/" ? [] : [{ rel: "canonical", href: canonicalUrl }]),
+        {
+          rel: "stylesheet",
+          href: appCss,
+        },
+        { rel: "icon", href: "/images/favicon.png", type: "image/png" },
+        { rel: "preconnect", href: "https://fonts.googleapis.com" },
+        { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+        { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" },
+      ],
+    };
+  },
   shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,

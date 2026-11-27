@@ -18,8 +18,9 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Bookkeeping, Power BI dashboards, websites, custom software, mobile apps and branding for small businesses, online stores and charities." },
       { property: "og:title", content: "Nedd Digital | Bookkeeping, Power BI & Digital Services" },
       { property: "og:description", content: "Clean books, clear reports and digital tools built around your business." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [
+      { rel: "canonical", href: "https://www.nedddigital.com/" },
     ],
   }),
   component: Index,
